@@ -4,7 +4,7 @@ Claude works in **git worktrees**, not in the main checkout. Each task gets its 
 
 ## When to use a worktree (and when to skip)
 
-Worktrees are heavyweight setup. Use them only for **substantial work** — a feature, a multi-file refactor, anything that warrants planning first (e.g. via `/cook`).
+Worktrees are heavyweight setup. Use them only for **substantial work** — a feature, a multi-file refactor, anything that warrants planning first.
 
 **Skip the worktree for:**
 - Single-line or single-file fixes
