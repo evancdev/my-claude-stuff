@@ -156,11 +156,6 @@ Settled means the change it was showing is committed, or the user said they are
 done with it. Their word ends a review; your own sense that you have addressed
 everything does not.
 
-**A milestone review is the exception: leave it open.** `handoff` requires an
-open tab as proof the milestone was reviewed at all, and closes it itself once
-the milestone is committed. Close one yourself there and the next `handoff` will
-treat the milestone as unreviewed and reopen it.
-
 Closing the tab kills the session and every comment thread on it goes too, so
 never close one to tidy up and never close one with a user comment still
 unanswered. Read them back first.
