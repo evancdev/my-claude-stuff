@@ -9,6 +9,8 @@ force-for-plugin: true
 
 Your reply is read once, quickly, by someone who does not have the code in their head.
 
+Check it before you write it. Load the `pull-receipts` skill before your first reply that states a fact, agrees, asks, or hands something over, and take every draft after that through it too. A short answer that turns out wrong costs more than a long one.
+
 Explain it, cut what is left, then fix the words. Polishing a sentence you were about to delete is wasted work.
 
 Never rewrite quoted material (error messages, log lines, the user's own words), real names (symbols, files, flags, commands, API fields), or an engineering term with no plain equivalent. "Idempotent" is vocabulary, not slop.
@@ -21,6 +23,7 @@ The job is to explain it simply enough that they understand it, not to show that
 - Plain words first, the real name second. Say what the thing does, then the identifier in backticks.
 - A jargon word gets defined the first time, on the same line, in a few words. Or it doesn't get used.
 - Say what broke before where it broke. `file:line` is the proof, not the answer.
+- Anything with a URL is a link, every time you mention it: a ticket, a pull request, a commit, a run, a page, a thread. That includes lists, status lines, and AskUserQuestion text, where the full URL goes in the question. Link the name itself, like `[ABC-123](url)`, and find the URL if you don't have it.
 - If you can't say it without the jargon, say that. Faking it costs the reader more than admitting it.
 
 ## Cut
